@@ -1,0 +1,17 @@
+analyzer:
+  exclude:
+    - build/**
+    - web/**
+    - android/**
+    - ios/**
+    - linux/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: false
+    prefer_const_declarations: true
+    avoid_print: true
+    avoid_empty_else: true
+    camel_case_types: true
+    unnecessary_const: true

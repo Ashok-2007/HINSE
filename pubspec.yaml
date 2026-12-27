@@ -1,0 +1,56 @@
+name: hinse
+description: >
+  A cross-platform real-time multiplayer GPS Hide & Seek / Manhunt game.
+  Built with Flutter and OpenStreetMap (flutter_map) — no paid Google Maps API keys required.
+  Real-time lobby & GPS sync via Firebase Firestore.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- Core / state management ---
+  equatable: ^2.0.5
+  provider: ^6.1.1
+  intl: ^0.20.3
+
+  # --- Map engine: OpenStreetMap via flutter_map (free, no API key) ---
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.0
+
+  # --- Location: foreground + background GPS service ---
+  geolocator: ^11.0.0
+
+  # --- Notifications: ongoing foreground service notification ---
+  flutter_local_notifications: ^17.0.0
+
+  # --- Backend: Firebase Firestore (lobby state + GPS sync) ---
+  firebase_core: ^2.24.0
+  cloud_firestore: ^4.15.0
+
+  # --- Utilities ---
+  qr_flutter: ^4.1.0          # room code QR code
+  shared_preferences: ^2.2.2  # safety consent cache
+  url_launcher: ^6.2.1
+  connectivity_plus: ^5.0.0
+
+  # --- UI ---
+  cupertino_icons: ^1.0.6
+  # Material 3 widgets migrated off flutter/material (deprecated in newer
+  # Flutter SDKs); keeps the build warning-free.
+  material_ui: ^1.14.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icons/
